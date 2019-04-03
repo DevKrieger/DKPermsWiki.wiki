@@ -16,16 +16,18 @@
   * [Spigot](Installation#spigot-single-server)
   * [BungeeCord](Installation#bungeecord-network)
 * [Storage setup](Storage-setup)
-* [Configuration](Configuration-%7C-config.yml)
+* [Permission Import](Permission-import)
+* [Configuration](Configuration)
 
 ### Development
 
-* [Get started](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started)
-  * [Maven](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started#maven)
-* [NetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-NetworkPlayer)
-* [OnlineNetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer)
+* [Get started](Get-started)
+* [PermissionPlayer](PermissionPlayer)
+* [Custom storage](Custom-storage)
+* [Platform integration](Platform-integration)
+* [Updater](Updater)
 
 ### Additional
 
 * [Discord](https://discordapp.com/invite/PawBsVy)
-* [Changelog](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/updates)
+* [Changelog](https://www.spigotmc.org/resources/dkperms-permissionsystem-mysql-yaml-bukkit-bungeecord-german-english.58810/updates)
