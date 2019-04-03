@@ -1,6 +1,6 @@
 ## DKPerms Wiki
 
-* [Home](/wiki)
+* [Home](Home)
 * [Support](Support)
 * [License](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
 
