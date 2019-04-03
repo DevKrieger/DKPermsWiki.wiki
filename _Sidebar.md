@@ -1,22 +1,22 @@
 ## DKPerms Wiki
 
 * [Home](/wiki)
-* [Support](https://github.com/DevKrieger/DKBans/wiki/Support)
+* [Support](Support)
 * [License](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
 
 ### Plugin usage
-* [Commands & Permissions](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions)
-* [Extensions](https://github.com/DevKrieger/DKBans/wiki/Official-extensions)
+* [Commands & Permissions](Commands-&-Permissions)
+* [Extensions](Official-extensions)
 
 ### Setup
 
-* [Installation](https://github.com/DevKrieger/DKBans/wiki/Installation)
-  * [Compatibility](https://github.com/DevKrieger/DKBans/wiki/Installation#compatibility)
-  * [Requirements](https://github.com/DevKrieger/DKBans/wiki/Installation#requirements)
-  * [Spigot](https://github.com/DevKrieger/DKBans/wiki/Installation#spigot-single-server)
-  * [BungeeCord](https://github.com/DevKrieger/DKBans/wiki/Installation#bungeecord-network)
-* [Storage setup](https://github.com/DevKrieger/DKBans/wiki/Storage-setup)
-* [Configuration](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml)
+* [Installation](Installation)
+  * [Compatibility](Installation#compatibility)
+  * [Requirements](Installation#requirements)
+  * [Spigot](Installation#spigot-single-server)
+  * [BungeeCord](Installation#bungeecord-network)
+* [Storage setup](Storage-setup)
+* [Configuration](Configuration-%7C-config.yml)
 
 ### Development
 
