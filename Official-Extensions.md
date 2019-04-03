@@ -1,12 +1,12 @@
 DKPerms has many official extensions that adds new features to your network.
 
 ### Available extensions
-* [Chat extension](#Chat-extension-(Spigot))
-* [Tablist extension](#Tablist-extension-(Spigot))
+* [Chat extension](#Chat-extension-Spigot)
+* [Tablist extension](#Tablist-extension-Spigot)
 * [Rank change message extension](#Rank-change-message-extension)
 * [Console command extension](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#console-command-extension)
 * [Rank change command extension](#Rank-change-command-extension)
-* [DKCoins / DKBans connection extension](#DKCoins-/-DKBans-connection-extension)
+* [DKCoins / DKBans connection extension](#DKCoins--DKBans-connection-extension)
 
 ***
 ### Chat extension (Spigot)
