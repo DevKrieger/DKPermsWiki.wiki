@@ -2,7 +2,7 @@ Official installation guide for DKPerms.
 
 You are able to install optional extensions for other cool features, [See here](Official-Extensions) for more information about extensions.
 
-If you have installation problems or something is not working, contact our [support.](https://github.com/DevKrieger/DKPermsWiki/wiki/Support)
+If you have installation problems or something is not working, contact our [support.](Support)
 
 
 ***
@@ -30,8 +30,8 @@ If you are using a BungeeCord network you will also need a external remote datab
 1. Put DKPerms in your plugin folder.
 1. Start your server.
 1. Select a database (For single server we recommend SQLite).
-1. Configure other possible options in the config, [see here](https://github.com/DevKrieger/DKPermsWiki/wiki/Configuration).
-1. Install optional extension, [see here](https://github.com/DevKrieger/DKPermsWiki/wiki/extensions).
+1. Configure other possible options in the config, [see here](Configuration).
+1. Install optional extension, [see here](official-extensions).
 1. Start your server.
 1. Import permissions from other permissionsystems (optional), [see here]()
 1. Setup your permissions via commands
@@ -43,8 +43,8 @@ If you are using a BungeeCord network you will also need a external remote datab
 1. Put DKPerms in your plugin folder.
 1. Start your server.
 1. Select a database (On Bungeecord ist only MySQL/MariaDB supported), [see here](https://github.com/DevKrieger/DKPermsWiki/wiki/Storage-setup).
-1. Configure other possible options in the config, [see here](https://github.com/DevKrieger/DKPermsWiki/wiki/Configuration).
-1. Install optional extension, [see here](https://github.com/DevKrieger/DKPermsWiki/wiki/extensions).
+1. Configure other possible options in the config, [see here](Configuration).
+1. Install optional extension, [see here](official-extensions).
 1. Start your server.
 1. Import permissions from other permissionsystems (optional), [see here]()
 1. Setup your permissions via commands
