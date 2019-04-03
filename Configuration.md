@@ -7,13 +7,13 @@ The standard configuration file.
 * [Security settings](#Security-settings)
 * [Synchronisation settings](#Synchronisation-settings)
 * [Servergroup settings](#Servergroup-settings)
-* [Display name settings](#Display name settings (Default-bukkit-player-display-names))
+* [Display name settings](#Display-name-settings-Default-bukkit-player-display-names)
 
 ***
 
 ### Advanced mode
 
-If the advanced mode in DKPerms is enabled, the advanced brings extra feature for managing permissions on different servers.
+If the advanced mode in DKPerms is enabled, the advanced mode brings extra feature for managing permissions on different servers.
 
 * ``advanced `` If the advanced mode is enabled.
 
