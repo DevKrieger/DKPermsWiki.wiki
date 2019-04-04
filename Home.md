@@ -8,3 +8,25 @@ DKPerms is an high configurable Minecraft PermissionSystem with a lot of feature
 
 ### Features
 * list
+* UUID support
+* Offline player support
+* MySQL or YAML
+* Spigot and BungeeCord
+* Live update through a network(BungeeCord/CloudNet)
+* world permissions
+* Server permissions
+* Servergroup permissions
+* Group permissions
+* Temporary permissions and groups
+* Negativ permission supported
+* Implementation groups
+* copy groups
+* Tablist and Chat (live update)
+* Default groups
+* Team Groups (list teammembers with /team)
+* /rank for simple group usage
+* Import from other permissionsystems
+* Vault permission and chat supported
+* PlaceHolder
+* Intern developer API
+* Cloudnet supported (V2 and V3)
