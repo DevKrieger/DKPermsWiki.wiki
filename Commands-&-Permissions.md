@@ -39,8 +39,8 @@ All commands and permissions for the DKPerms plugin.
 | SubCommand| Description|
 | --- |--- |
 | add <permission> {world} {time} {unit} |Add a permission to a group or player. |
-| add server <server> <permission> {world} {time} {unit} |Add a permission to a group or player on specified servers. |
-| add group <serverGroup> <permission> {world} {time} {unit} |Add a permission to a group or player on specified server groups. |
+| add server <server> <permission> {world} {time} {unit} |Add a permission to a group or player on a specified servers. |
+| add group <serverGroup> <permission> {world} {time} {unit} |Add a permission to a group or player on a specified server groups. |
 | remove <permission> |Remove a global permission from a group or player. |
 | remove server <server> <permission> |Remove a permission from a group or player on a specified server.  |
 | remove group <serverGroup> <permission> |Remove a permission from a group or player on a specified server group. |
@@ -58,3 +58,11 @@ This command is only for chaning ranks of players.
 |``/rank`` | dkperms.rank.see | Shows his ranks.
 |``/rank <player>`` | dkperms.rank.see.other | Shows ranks of a player.
 |``/rank set/add/remove <player> <group> {time} {unit} `` | dkperms.rank.change | Change ranks of a player.
+
+### Permissions
+
+| Permission| Description|
+| --------- | --- | --- |
+|``perms.admin`` | Gives access to the /perm command
+|``dkperms.rank.change.[rank]`` | Gives access to use a permission group (Only in /rank)
+|``dkperms.rank.change.all`` | Gives access to all permission groups 
