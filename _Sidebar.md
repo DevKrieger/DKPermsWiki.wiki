@@ -21,12 +21,9 @@
 
 ### Development
 
-* [Get started](Get-started)
-* [PermissionPlayer](PermissionPlayer)
-* [PermissionGroup](PermissionGroup)
-* [Custom storage](Custom-storage)
-* [Platform integration](Platform-integration)
-* [Updater](Updater)
+* [Get started](Development-%7C-Get-started)
+* [PermissionPlayer](Development-%7C-PermissionPlayer)
+* [PermissionGroup](Development-%7C-PermissionGroup)
 
 ### Additional
 
