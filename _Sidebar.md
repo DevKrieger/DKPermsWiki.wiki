@@ -23,6 +23,7 @@
 
 * [Get started](Get-started)
 * [PermissionPlayer](PermissionPlayer)
+* [Permissiongroup](PermissionGroup)
 * [Custom storage](Custom-storage)
 * [Platform integration](Platform-integration)
 * [Updater](Updater)
