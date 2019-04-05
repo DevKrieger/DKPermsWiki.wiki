@@ -30,3 +30,12 @@ DKPerms is an high configurable Minecraft PermissionSystem with a lot of feature
 * PlaceHolder
 * Intern developer API
 * Cloudnet supported (V2 and V3)
+
+### Support
+
+[![Join DKPlugins Discord](https://discordapp.com/api/guilds/513441444959223809/embed.png?style=banner2)](https://discord.gg/PawBsVy)
+
+### License
+See the license for this project.
+
+[See there](https://github.com/DevKrieger/DKPermsWiki/blob/master/LICENSE)
