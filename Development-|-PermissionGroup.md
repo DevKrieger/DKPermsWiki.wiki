@@ -4,7 +4,7 @@ The PermissionGroup is the group object of DKPerms, you can get information from
 * [Get a player](#Get-a-player)
 * [Simple getter](#Simple-getter)
 * [Permissions](#Permissions)
-* [Groups](#Properties)
+* [Groups](#Groups)
 
 ***
 
