@@ -2,7 +2,7 @@
 
 * [Home](Home)
 * [Support](Support)
-* [License](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
+* [License](https://github.com/DevKrieger/DKPermsWiki/blob/master/LICENSE)
 
 ### Plugin usage
 * [Commands & Permissions](Commands-&-Permissions)
