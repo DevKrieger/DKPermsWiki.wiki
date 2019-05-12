@@ -62,7 +62,7 @@ This command is only for chaning ranks of players.
 ### Permissions
 
 | Permission| Description|
-| --------- | --- | --- |
-|``perms.admin`` | Gives access to the /perm command
+| --------- | --- |
+|``dkperms.admin`` | Gives access to the /perm command
 |``dkperms.rank.change.[rank]`` | Gives access to use a permission group (Only in /rank)
 |``dkperms.rank.change.all`` | Gives access to all permission groups 
