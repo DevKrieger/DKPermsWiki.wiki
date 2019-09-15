@@ -57,7 +57,7 @@ This command is only for chaning ranks of players.
 | --------- | --- | --- |
 |``/rank`` | dkperms.rank.see | Shows his ranks.
 |``/rank <player>`` | dkperms.rank.see.other | Shows ranks of a player.
-|``/rank set/add/remove <player> <group> {time} {unit} `` | dkperms.rank.change | Change ranks of a player.
+|``/rank <player> set/add/remove <group> {time} {unit} `` | dkperms.rank.change | Change ranks of a player.
 
 ### Permissions
 
