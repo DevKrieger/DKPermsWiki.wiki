@@ -18,6 +18,7 @@ All commands and permissions for the DKPerms plugin.
 |``implementation set <group> {time} {unit}``| Set a group to another group.
 |``implementation add <group> {time} {unit}``| Add a group to another group.
 |``implementation remove <group>``| Remove a group from another group.
+|``implementation remove <group>``| List all users in this group.
 
 
 ### User commands
